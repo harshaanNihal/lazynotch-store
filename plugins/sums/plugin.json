@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "id": "sums",
+  "name": "Sums",
+  "version": "1.0.0",
+  "author": "lazyNotch",
+  "licence": "GPL-3.0",
+  "about": "Sums, percentages and units. The last five stay.",
+  "symbol": "plus.forwardslash.minus"
+}

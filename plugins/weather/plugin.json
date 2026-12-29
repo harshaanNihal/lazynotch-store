@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "id": "weather",
+  "name": "Weather",
+  "version": "1.0.0",
+  "author": "lazyNotch",
+  "licence": "GPL-3.0",
+  "about": "The weather now and for the next days, from Open-Meteo.",
+  "symbol": "cloud.sun",
+  "sites": ["api.open-meteo.com", "geocoding-api.open-meteo.com"]
+}

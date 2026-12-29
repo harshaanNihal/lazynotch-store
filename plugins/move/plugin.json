@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "id": "move",
+  "name": "Move",
+  "version": "1.0.0",
+  "author": "lazyNotch",
+  "licence": "GPL-3.0",
+  "about": "A quiet word beside the notch when it is time to stand up.",
+  "symbol": "figure.walk",
+  "reminders": true
+}
