@@ -1,0 +1,58 @@
+{
+  "format" : 1,
+  "plugins" : [
+    {
+      "plugin" : {
+        "about" : "A quiet word beside the notch when it is time to stand up.",
+        "author" : "lazyNotch",
+        "format" : 1,
+        "id" : "move",
+        "licence" : "GPL-3.0",
+        "name" : "Move",
+        "reminders" : true,
+        "symbol" : "figure.walk",
+        "version" : "1.0.0"
+      },
+      "sha256" : {
+        "main.js" : "b6f56a1331ccd66fcf86469ef1040e3d41d6364e88b9be570818466c216f75a1",
+        "plugin.json" : "93c3921621de06292697e365bc0bbd18fdea50983c2b731a7885b5ad4e05f265"
+      }
+    },
+    {
+      "plugin" : {
+        "about" : "Sums, percentages and units. The last five stay.",
+        "author" : "lazyNotch",
+        "format" : 1,
+        "id" : "sums",
+        "licence" : "GPL-3.0",
+        "name" : "Sums",
+        "symbol" : "plus.forwardslash.minus",
+        "version" : "1.0.0"
+      },
+      "sha256" : {
+        "main.js" : "91d4bfd6f38385c9b347f235559e8c5fe21a2762712bd263cf20e6e915911cf0",
+        "plugin.json" : "799426329e99f5a88f687b21ce6d07a3c8b97fdc0139d3644b2b12061623024f"
+      }
+    },
+    {
+      "plugin" : {
+        "about" : "The weather now and for the next days, from Open-Meteo.",
+        "author" : "lazyNotch",
+        "format" : 1,
+        "id" : "weather",
+        "licence" : "GPL-3.0",
+        "name" : "Weather",
+        "sites" : [
+          "api.open-meteo.com",
+          "geocoding-api.open-meteo.com"
+        ],
+        "symbol" : "cloud.sun",
+        "version" : "1.0.0"
+      },
+      "sha256" : {
+        "main.js" : "246bb5544e2e7fb45648243f3ce8927c8444767679ea382f37efbfffc6002e94",
+        "plugin.json" : "69ffc3e70775931ecb41993ddd07e338775dee18b3f14bed0ed089b79bf8c6c1"
+      }
+    }
+  ]
+}
