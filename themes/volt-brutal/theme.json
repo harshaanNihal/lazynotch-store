@@ -1,0 +1,41 @@
+{
+  "about" : "Signal block · grid",
+  "accentName" : "Chartreuse",
+  "author" : "lazyNotch",
+  "background" : "blocks",
+  "cards" : "block",
+  "colours" : {
+    "alive" : "#9dff1a",
+    "fault" : "#ff6464",
+    "ground" : "#0b0e06",
+    "ink" : "#edf5dc",
+    "inkDim" : "#73805e",
+    "inkDimText" : "#8a9874",
+    "inkSecondary" : "#b3c29b",
+    "slate" : "#586642",
+    "well" : "#171d0d"
+  },
+  "corners" : "square",
+  "creature" : "block",
+  "font" : {
+    "design" : "monospaced",
+    "titles" : true
+  },
+  "format" : 1,
+  "frame" : {
+    "opacity" : 0.72,
+    "shadow" : 2,
+    "stroke" : 1.5
+  },
+  "glow" : "bright",
+  "id" : "volt-brutal",
+  "licence" : "GPL-3.0",
+  "moments" : [
+    "reveal"
+  ],
+  "motion" : "lively",
+  "name" : "Volt Brutal",
+  "scheme" : "dark",
+  "twin" : "volt-paper",
+  "version" : "1.0.0"
+}

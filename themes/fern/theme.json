@@ -1,0 +1,38 @@
+{
+  "about" : "Leaf light · raked arcs",
+  "accentName" : "Sage",
+  "aliases" : [
+    "garden",
+    "paperman"
+  ],
+  "author" : "lazyNotch",
+  "avatar" : "orb",
+  "background" : "paper",
+  "cards" : "soft",
+  "colours" : {
+    "alive" : "#85b57e",
+    "fault" : "#ff6b6b",
+    "ground" : "#131c11",
+    "ink" : "#f0ece0",
+    "inkDim" : "#7d8b74",
+    "inkDimText" : "#95a48b",
+    "inkSecondary" : "#b4c2ab",
+    "slate" : "#3e4c39",
+    "well" : "#1e2a1b"
+  },
+  "corners" : "soft",
+  "font" : {
+    "design" : "serif"
+  },
+  "format" : 1,
+  "glow" : "off",
+  "id" : "fern",
+  "licence" : "GPL-3.0",
+  "moments" : [
+    "arcs"
+  ],
+  "motion" : "calm",
+  "name" : "Fern",
+  "scheme" : "dark",
+  "version" : "1.0.0"
+}

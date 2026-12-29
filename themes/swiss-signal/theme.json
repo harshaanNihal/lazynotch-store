@@ -1,0 +1,44 @@
+{
+  "about" : "Crosshair · drafting grid",
+  "accentName" : "Emerald",
+  "author" : "lazyNotch",
+  "background" : "grid",
+  "cards" : "rule",
+  "colours" : {
+    "alive" : "#00e083",
+    "aliveInk" : "#00663b",
+    "bandAlive" : "#1affa0",
+    "bandSlateDeep" : "#586282",
+    "fault" : "#98151a",
+    "ground" : "#e8eae4",
+    "ink" : "#11162b",
+    "inkDim" : "#5b6482",
+    "inkDimText" : "#505975",
+    "inkSecondary" : "#3a4361",
+    "needsYouInk" : "#6e4400",
+    "slate" : "#747d9c",
+    "well" : "#d7dbd0"
+  },
+  "corners" : "square",
+  "creature" : "cross",
+  "font" : {
+    "data" : "Menlo-Regular",
+    "design" : "system",
+    "family" : "Helvetica Neue",
+    "titles" : true
+  },
+  "format" : 1,
+  "frame" : {
+    "opacity" : 0.75,
+    "stroke" : 1,
+    "usesInk" : true
+  },
+  "glow" : "off",
+  "id" : "swiss-signal",
+  "licence" : "GPL-3.0",
+  "motion" : "calm",
+  "name" : "Swiss Signal",
+  "scheme" : "light",
+  "twin" : "swiss-carbon",
+  "version" : "1.0.0"
+}

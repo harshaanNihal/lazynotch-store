@@ -1,0 +1,56 @@
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Get lazyNotch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download -R harshaanNihal/lazynotch -p '*.zip' -D "$RUNNER_TEMP/app"
+          ditto -x -k "$RUNNER_TEMP"/app/*.zip "$RUNNER_TEMP/app"
+      - name: Check every theme and write the list
+        run: |
+          "$RUNNER_TEMP/app/lazyNotch.app/Contents/MacOS/lazynotch" theme index "$PWD"
+
+  list:
+    if: github.event_name == 'push'
+    permissions:
+      contents: write
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Get lazyNotch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download -R harshaanNihal/lazynotch -p '*.zip' -D "$RUNNER_TEMP/app"
+          ditto -x -k "$RUNNER_TEMP"/app/*.zip "$RUNNER_TEMP/app"
+      - name: Check every theme and write the list
+        run: |
+          "$RUNNER_TEMP/app/lazyNotch.app/Contents/MacOS/lazynotch" theme index "$PWD"
+      - name: Save the list
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --quiet -- index.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json
+          git commit -m "chore: update the list"
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main

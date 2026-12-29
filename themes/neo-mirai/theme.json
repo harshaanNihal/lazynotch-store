@@ -1,0 +1,40 @@
+{
+  "about" : "Horizon · sunrise · agenda rail",
+  "accentName" : "Gold",
+  "aliases" : [
+    "neomirai"
+  ],
+  "author" : "lazyNotch",
+  "avatar" : "sunDisc",
+  "background" : "horizon",
+  "cards" : "cut",
+  "colours" : {
+    "alive" : "#cccc38",
+    "fault" : "#ff5c8a",
+    "ground" : "#1d1f21",
+    "ink" : "#fff6e6",
+    "inkDim" : "#7a7467",
+    "inkDimText" : "#979184",
+    "inkSecondary" : "#aa9e8a",
+    "slate" : "#45423b",
+    "well" : "#232c2b"
+  },
+  "corners" : "square",
+  "font" : {
+    "data" : "Azeret Mono",
+    "design" : "system",
+    "family" : "Chakra Petch",
+    "titles" : true
+  },
+  "format" : 1,
+  "glow" : "off",
+  "id" : "neo-mirai",
+  "licence" : "GPL-3.0",
+  "moments" : [
+    "rail"
+  ],
+  "motion" : "calm",
+  "name" : "Neo Mirai",
+  "scheme" : "dark",
+  "version" : "1.0.0"
+}

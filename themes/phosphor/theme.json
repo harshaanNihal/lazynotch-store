@@ -1,0 +1,39 @@
+{
+  "about" : "Raster · warm-up",
+  "accentName" : "Green",
+  "author" : "lazyNotch",
+  "background" : "scan",
+  "cards" : "screen",
+  "colours" : {
+    "alive" : "#33ff7e",
+    "bubble" : "#0c2116",
+    "fault" : "#ff6464",
+    "gitBranch" : "#86d6a7",
+    "ground" : "#04100a",
+    "ink" : "#c4ffda",
+    "inkDim" : "#4c8f6b",
+    "inkDimText" : "#68b88a",
+    "inkSecondary" : "#86d6a7",
+    "planMode" : "#86d6a7",
+    "pullRequest" : "#86d6a7",
+    "slate" : "#37694d",
+    "well" : "#0c2116"
+  },
+  "corners" : "round",
+  "creature" : "sprite",
+  "font" : {
+    "design" : "monospaced",
+    "titles" : true
+  },
+  "format" : 1,
+  "glow" : "bright",
+  "id" : "phosphor",
+  "licence" : "GPL-3.0",
+  "moments" : [
+    "reveal"
+  ],
+  "motion" : "calm",
+  "name" : "Phosphor",
+  "scheme" : "dark",
+  "version" : "1.0.0"
+}

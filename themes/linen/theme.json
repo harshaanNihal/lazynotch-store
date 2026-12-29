@@ -1,0 +1,43 @@
+{
+  "about" : "Leaf light · linen grain",
+  "accentName" : "Orchid",
+  "author" : "lazyNotch",
+  "avatar" : "orb",
+  "background" : "paper",
+  "cards" : "stitched",
+  "colours" : {
+    "alive" : "#f5b0ec",
+    "aliveInk" : "#8f2480",
+    "bandFault" : "#ff6b6b",
+    "bandInk" : "#f2e8f3",
+    "bandInkSecondary" : "#bfaec3",
+    "bandOnAccent" : "#1c111f",
+    "bandSlate" : "#847689",
+    "bandSlateDeep" : "#523f58",
+    "bandWell" : "#2b1d30",
+    "bubbleInk" : "#f2e8f3",
+    "fault" : "#a7191f",
+    "ground" : "#f4efe6",
+    "ink" : "#241a28",
+    "inkDim" : "#716376",
+    "inkDimText" : "#6c5e70",
+    "inkSecondary" : "#594c5e",
+    "needsYouInk" : "#784b00",
+    "onBubble" : "#f2e8f3",
+    "slate" : "#b7abb9",
+    "well" : "#e8e0d3"
+  },
+  "corners" : "soft",
+  "font" : {
+    "design" : "serif"
+  },
+  "format" : 1,
+  "glow" : "off",
+  "id" : "linen",
+  "licence" : "GPL-3.0",
+  "motion" : "calm",
+  "name" : "Linen",
+  "scheme" : "light",
+  "twin" : "velvet",
+  "version" : "1.0.0"
+}

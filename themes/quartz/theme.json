@@ -1,0 +1,51 @@
+{
+  "about" : "Caustic facets · reveal",
+  "accentName" : "Ultraviolet",
+  "author" : "lazyNotch",
+  "background" : "glass",
+  "cards" : "glass",
+  "colours" : {
+    "alive" : "#c46bff",
+    "aliveInk" : "#6a12b0",
+    "bandFault" : "#ff6b6b",
+    "bandInk" : "#ebe6fa",
+    "bandInkSecondary" : "#aca0d4",
+    "bandOnAccent" : "#090714",
+    "bandSlate" : "#6b5f94",
+    "bandSlateDeep" : "#62568a",
+    "bandWell" : "#16112b",
+    "bubble" : "#e2dcf2",
+    "bubbleInk" : "#18112e",
+    "fault" : "#9e181e",
+    "ground" : "#f1eefa",
+    "ink" : "#18112e",
+    "inkDim" : "#565a8a",
+    "inkDimText" : "#574b80",
+    "inkSecondary" : "#443967",
+    "needsYouInk" : "#6e4400",
+    "onBubble" : "#ebe6fa",
+    "slate" : "#75699e",
+    "well" : "#e2dcf2"
+  },
+  "corners" : "round",
+  "creature" : "diamond",
+  "font" : {
+    "data" : "Menlo-Regular",
+    "design" : "system",
+    "family" : "Futura",
+    "titles" : true
+  },
+  "format" : 1,
+  "frame" : {
+    "opacity" : 0.45,
+    "stroke" : 1
+  },
+  "glow" : "off",
+  "id" : "quartz",
+  "licence" : "GPL-3.0",
+  "motion" : "calm",
+  "name" : "Quartz",
+  "scheme" : "light",
+  "twin" : "prism",
+  "version" : "1.0.0"
+}

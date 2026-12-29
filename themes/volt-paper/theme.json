@@ -1,0 +1,50 @@
+{
+  "about" : "Signal block · grid",
+  "accentName" : "Chartreuse",
+  "author" : "lazyNotch",
+  "background" : "blocks",
+  "cards" : "block",
+  "colours" : {
+    "alive" : "#8ce612",
+    "aliveInk" : "#355c00",
+    "bandAlive" : "#9dff1a",
+    "bandFault" : "#ff6464",
+    "bandInk" : "#edf5dc",
+    "bandInkSecondary" : "#b3c29b",
+    "bandOnAccent" : "#0b0e06",
+    "bandSlate" : "#73805e",
+    "bandSlateDeep" : "#586642",
+    "bandWell" : "#171d0d",
+    "bubbleInk" : "#edf5dc",
+    "fault" : "#a3191f",
+    "ground" : "#f0f3e6",
+    "ink" : "#14190a",
+    "inkDim" : "#5a6640",
+    "inkDimText" : "#4e5835",
+    "inkSecondary" : "#3c4527",
+    "needsYouInk" : "#6e4400",
+    "onBubble" : "#edf5dc",
+    "slate" : "#68734f",
+    "well" : "#e1e6d4"
+  },
+  "corners" : "square",
+  "creature" : "block",
+  "font" : {
+    "design" : "monospaced",
+    "titles" : true
+  },
+  "format" : 1,
+  "frame" : {
+    "opacity" : 0.72,
+    "shadow" : 2,
+    "stroke" : 1.5
+  },
+  "glow" : "off",
+  "id" : "volt-paper",
+  "licence" : "GPL-3.0",
+  "motion" : "lively",
+  "name" : "Volt Paper",
+  "scheme" : "light",
+  "twin" : "volt-brutal",
+  "version" : "1.0.0"
+}

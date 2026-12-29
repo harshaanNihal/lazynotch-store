@@ -1,0 +1,41 @@
+{
+  "about" : "Die-cut · halftone",
+  "accentName" : "Pink",
+  "author" : "lazyNotch",
+  "background" : "dots",
+  "cards" : "sticker",
+  "colours" : {
+    "alive" : "#ff3dae",
+    "aliveInk" : "#8c107b",
+    "bandSlateDeep" : "#5a6286",
+    "fault" : "#98151a",
+    "ground" : "#d3e8ff",
+    "ink" : "#1a1033",
+    "inkDim" : "#6f7aae",
+    "inkDimText" : "#5a507f",
+    "inkSecondary" : "#473c6b",
+    "needsYouInk" : "#6e4400",
+    "slate" : "#a9bcdd",
+    "well" : "#f6faff"
+  },
+  "corners" : "round",
+  "creature" : "flower",
+  "font" : {
+    "design" : "rounded",
+    "titles" : true
+  },
+  "format" : 1,
+  "frame" : {
+    "opacity" : 0.9,
+    "shadow" : 2,
+    "stroke" : 1.5,
+    "usesInk" : true
+  },
+  "glow" : "off",
+  "id" : "sticker",
+  "licence" : "GPL-3.0",
+  "motion" : "lively",
+  "name" : "Sticker",
+  "scheme" : "light",
+  "version" : "1.0.0"
+}

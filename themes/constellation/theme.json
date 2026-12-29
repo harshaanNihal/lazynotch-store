@@ -1,0 +1,37 @@
+{
+  "about" : "Slow drift · starlight",
+  "accentName" : "Violet",
+  "author" : "lazyNotch",
+  "background" : "stars",
+  "cards" : "glass",
+  "colours" : {
+    "alive" : "#c48aff",
+    "bubble" : "#191536",
+    "fault" : "#ff6b6b",
+    "ground" : "#07060e",
+    "ink" : "#ece8fa",
+    "inkDim" : "#807e93",
+    "inkDimText" : "#9c94c4",
+    "inkSecondary" : "#b4add0",
+    "slate" : "#5d5979",
+    "well" : "#191536"
+  },
+  "corners" : "square",
+  "creature" : "triangle",
+  "font" : {
+    "design" : "system",
+    "family" : "Avenir Next",
+    "titles" : true
+  },
+  "format" : 1,
+  "glow" : "bright",
+  "id" : "constellation",
+  "licence" : "GPL-3.0",
+  "moments" : [
+    "reveal"
+  ],
+  "motion" : "calm",
+  "name" : "Constellation",
+  "scheme" : "dark",
+  "version" : "1.0.0"
+}

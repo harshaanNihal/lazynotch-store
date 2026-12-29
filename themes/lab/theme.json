@@ -1,0 +1,36 @@
+{
+  "about" : "Split-flap · scan line",
+  "accentName" : "Sky",
+  "aliases" : [
+    "research-lab"
+  ],
+  "author" : "lazyNotch",
+  "avatar" : "monogram",
+  "cards" : "split",
+  "colours" : {
+    "alive" : "#9cc4e4",
+    "bubble" : "#2a261e",
+    "fault" : "#ef5c58",
+    "gitBranch" : "#a79e90",
+    "ground" : "#16140f",
+    "ink" : "#e5ddd2",
+    "inkDim" : "#7a7266",
+    "inkDimText" : "#9a9183",
+    "inkSecondary" : "#a79e90",
+    "slate" : "#4a443a",
+    "well" : "#2a261e"
+  },
+  "corners" : "square",
+  "font" : {
+    "design" : "monospaced",
+    "titles" : true
+  },
+  "format" : 1,
+  "glow" : "off",
+  "id" : "lab",
+  "licence" : "GPL-3.0",
+  "motion" : "calm",
+  "name" : "Lab",
+  "scheme" : "dark",
+  "version" : "1.0.0"
+}
